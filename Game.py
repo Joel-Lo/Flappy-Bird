@@ -25,7 +25,7 @@ PAGE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>__TITLE__</title>
+  <title>Flappy Bird</title>
   <style>
     * { box-sizing: border-box; }
     body {
